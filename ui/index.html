@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>Glide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="backdrop" hidden></div>
+  <header id="chrome">
+    <div id="tabstrip">
+      <div id="tabs" role="tablist"></div>
+      <span id="private-badge" hidden>プライベート</span>
+      <button id="new-tab" class="icon" title="新規タブ (⌘T)" aria-label="新規タブ"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></button>
+    </div>
+    <div id="toolbar">
+      <button id="back" class="icon" title="戻る (⌘[)" aria-label="戻る"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+      <button id="forward" class="icon" title="進む (⌘])" aria-label="進む"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+      <button id="reload" class="icon" title="再読み込み (⌘R)" aria-label="再読み込み">
+        <svg class="i-reload" viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5V5h-2.5"/></svg>
+        <svg class="i-stop" viewBox="0 0 16 16"><path d="m4 4 8 8M12 4l-8 8"/></svg>
+      </button>
+      <form id="address-form" autocomplete="off">
+        <span id="security"></span>
+        <input id="address" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="検索または URL を入力" aria-label="アドレス" role="combobox" aria-expanded="false" aria-controls="suggestions">
+        <button id="zoom" type="button" title="実際のサイズに戻す (⌘0)" hidden></button>
+        <button id="star" type="button" class="icon" title="ブックマーク (⌘D)" aria-label="ブックマーク"><svg viewBox="0 0 16 16"><path d="m8 2 1.8 3.8 4.2.5-3.1 2.9.8 4.1L8 11.3l-3.7 2 .8-4.1L2 6.3l4.2-.5z"/></svg></button>
+      </form>
+      <button id="downloads" class="icon" data-panel="downloads" title="ダウンロード (⌥⌘L)" aria-label="ダウンロード"><svg viewBox="0 0 16 16"><path d="M8 2.5v7M5 7l3 3 3-3M3 13h10"/></svg><span id="dl-badge" hidden></span></button>
+      <button id="menu" class="icon" data-panel="menu" title="メニュー" aria-label="メニュー"><svg viewBox="0 0 16 16"><path d="M3 4.5h10M3 8h10M3 11.5h10"/></svg></button>
+    </div>
+    <form id="findbar" hidden>
+      <input id="find" type="text" spellcheck="false" placeholder="ページ内を検索" aria-label="ページ内を検索">
+      <span id="find-result" role="status"></span>
+      <button type="button" id="find-prev" class="icon" title="前へ (⇧⌘G)" aria-label="前へ"><svg viewBox="0 0 16 16"><path d="m3 10 5-5 5 5"/></svg></button>
+      <button type="submit" class="icon" title="次へ (⌘G)" aria-label="次へ"><svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></button>
+      <button type="button" id="find-close" class="icon" title="閉じる (esc)" aria-label="検索を閉じる"><svg viewBox="0 0 16 16"><path d="m4 4 8 8M12 4l-8 8"/></svg></button>
+    </form>
+    <div id="progress"></div>
+  </header>
+
+  <ul id="suggestions" role="listbox" hidden></ul>
+  <section id="panel" role="dialog" hidden></section>
+  <main id="page" hidden></main>
+  <div id="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

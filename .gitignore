@@ -1,0 +1,36 @@
+CLAUDE.md
+
+/private
+# Rust
+/target/
+
+# Packaging
+/build/
+*.dmg
+.DS_Store
+
+# 生成物・ログ
+graphify-out/
+*.iconset/
+*.log
+*.profraw
+
+# 閲覧データ (GLIDE_DATA_DIR をプロジェクト内にした場合)
+*.sqlite3
+*.sqlite3-*
+
+# 秘密情報・署名用の鍵
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# エディタ・個人設定
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json

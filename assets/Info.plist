@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>app.glide.browser</string>
+  <key>CFBundleName</key><string>Glide</string>
+  <key>CFBundleDisplayName</key><string>Glide</string>
+  <key>CFBundleExecutable</key><string>glide</string>
+  <key>CFBundleIconFile</key><string>icon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleDevelopmentRegion</key><string>ja</string>
+  <!-- バージョンは package.sh が VERSION から書き込む -->
+  <key>CFBundleShortVersionString</key><string>0.0.0</string>
+  <key>CFBundleVersion</key><string>0.0.0</string>
+  <key>CFBundleLocalizations</key><array><string>ja</string><string>en</string></array>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSCameraUsageDescription</key><string>許可したサイトでのビデオ通話などに使います。</string>
+  <key>NSMicrophoneUsageDescription</key><string>許可したサイトでの音声通話などに使います。</string>
+  <!-- ブラウザなので http:// のページも表示できるようにする (WebView 内のみ) -->
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <key>NSAllowsArbitraryLoadsInWebContent</key><true/>
+    <key>NSAllowsLocalNetworking</key><true/>
+  </dict>
+</dict>
+</plist>
